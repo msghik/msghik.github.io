@@ -3,8 +3,6 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
-published: false
-sitemap: false
 ---
 
 {% if site.author.googlescholar %}

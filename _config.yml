@@ -12,7 +12,7 @@ title: "Mohammad Sadegh Gholizadeh"
 title_separator: "-"
 name: &name "Mohammad Sadegh Gholizadeh"
 
-description: &description "Mohammad Sadegh Gholizadeh - Computer Science Researcher, MS Student at Amirkabir University of Technology (Tehran Polytechnic). Research interests in NLP, LLMs, Speech Recognition, and Machine Learning."
+description: &description "Mohammad Sadegh Gholizadeh - Research Assistant at University of South Carolina, Quantitative Researcher at Allora Labs, and CS M.Sc. student. Research in NLP, AI Safety, LLMs, Speech, and Machine Learning."
 url: "https://msghik.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl: "" # the subpath of your site, e.g. "/blog"
 repository: "msghik/msghik.github.io"
@@ -25,7 +25,7 @@ author:
   avatar: "profile.jpg"
   name: "Mohammad Sadegh Gholizadeh"
   pronouns: "he/his"
-  bio: "CS M.Sc. @ Amirkabir University of Technology"
+  bio: "Research Assistant @ USC | Quantitative Researcher @ Allora Labs"
   location: "Tehran, Iran"
   # employer: "Volunteer Researcher at University of Waterloo"
   uri: # URL

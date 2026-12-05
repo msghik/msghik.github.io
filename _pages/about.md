@@ -1,30 +1,43 @@
 ---
 permalink: /
 title: "Mohammad Sadegh Gholizadeh"
-excerpt: "Computer Science Researcher | MS Student at Amirkabir University of Technology | Research in NLP, LLMs, and Machine Learning"
+excerpt: "Computer Science Researcher | Research Assistant at University of South Carolina | NLP, AI Safety, LLMs, and Speech"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am Mohammad Sadegh Gholizadeh, a computer science researcher and a current MS student in Computer Science at [Amirkabir University of Technology (Tehran Polytechnic)](https://aut.ac.ir/en). I earned my B.Sc. degree in Computer Engineering from [Shahid Rajaee Teacher Training University](https://sru.ac.ir/en) in 2024, where I graduated with distinction. 
+I am Mohammad Sadegh Gholizadeh, a computer science researcher, Research Assistant at the [University of South Carolina](https://www.sc.edu/), Quantitative Researcher at Allora Labs, and M.Sc. student in Computer Science at [Amirkabir University of Technology (Tehran Polytechnic)](https://aut.ac.ir/en) and [Sharif University of Technology](https://en.sharif.edu/). I earned my B.Sc. in Computer Engineering from [Shahid Rajaee Teacher Training University](https://sru.ac.ir/en) in 2024.
 
-[Download my resume (PDF)](/files/resume.pdf)
+[Download my resume (PDF)](/files/resume.pdf) · [alphaXiv](https://www.alphaxiv.org/@mohammad-sadegh-gholizadeh) · [Google Scholar](https://scholar.google.com/citations?user=udc3wtoAAAAJ)
 
-Currently, I am a Research Assistant at the [University of South Carolina](https://www.sc.edu/), advised by [Prof. Pooyan Jamshidi](https://pooyanjamshidi.github.io/), where I am working on Subliminal Learning and Subliminal Steering Concering AI Safety. I also work on In Context Scheaming and Fake Alignment in LLMs. 
+At the [University of South Carolina](https://www.sc.edu/), advised by [Prof. Pooyan Jamshidi](https://pooyanjamshidi.github.io/), I study subliminal learning and steering for AI safety, as well as in-context scheming and fake alignment in LLMs. At Allora Labs, I work as a Quantitative Researcher developing event-driven ML systems, MLOps pipelines, enterprise AI chatbots, and ASR architectures. I also work as a Machine Learning Engineer at Stealth AI.
 
-This past summer (June-August 2025), I was a Machine Learning Research Intern at [Google DeepMind](https://deepmind.google/). My work involved engineering the Speech-to-Retrieval (S2R) engine, a novel dual-encoder architecture that directly maps spoken queries to retrieval intent, bypassing ASR to solve cascade modeling error propagation. I also have previous research experience collaborating with [Professor Yuntian Deng](https://yuntiandeng.com/) at the [University of Waterloo](https://uwaterloo.ca/) on implicit chain-of-thought reasoning in LLMs and industry experience at Allora Labs developing event-driven ML systems, MLOps pipelines, enterprise-scale AI chatbots, and ASR architectures.
+Previously, I was a Scientific Researcher / ML Research Intern at [Google DeepMind](https://deepmind.google/) (June–August 2025), where I engineered a Speech-to-Retrieval (S2R) system that maps spoken queries directly to retrieval intent without an ASR step, and a Research Scientist at Snorkel AI (April–June 2025). I also collaborated with [Professor Yuntian Deng](https://yuntiandeng.com/) at the [University of Waterloo](https://uwaterloo.ca/) on implicit chain-of-thought reasoning in LLMs.
 
 Research Interests
 ======
 My research interests span several areas of artificial intelligence:
-* **Natural Language Processing**: Large Language Models (LLMs), Reasoning, AI Safety, and Interpretability.
-* **Speech Recognition**: Automatic Speech Recognition (ASR), particularly with Whisper-based models.
+* **Natural Language Processing & AI Safety**: Large Language Models (LLMs), Subliminal Learning and Steering, In-Context Scheming, Fake Alignment, Reasoning, and Interpretability.
+* **Speech Processing**: Speech-to-Retrieval (S2R) and Automatic Speech Recognition (ASR).
+* **Computer Vision**: Medical image analysis and aerial-image object detection.
 
-Academic Background
+Publications
 ======
-As a member of [Iran's National Elite Foundation](https://bmn.ir/en) and recipient of a fully funded scholarship from Shahid Rajaee University, I ranked 636th among more than 144,000 students in Iran's Nationwide University Entrance Exam. Throughout my undergraduate studies, I maintained a strong academic record (placing on the Dean's List in all semesters except one) while actively engaging in research and teaching activities.
+For full details, see my [Publications page](/publications/) or [alphaXiv profile](https://www.alphaxiv.org/@mohammad-sadegh-gholizadeh).
+
+* **Last Translation Benchmark** (September 2026)  
+  Vilém Zouhar, Niyati Bafna, ..., **Mohammad Sadegh Gholizadeh**, et al.  
+  [[arXiv](https://arxiv.org/abs/2609.04173)] [[alphaXiv](https://www.alphaxiv.org/abs/2609.04173)]
+
+* **Reliable Detection of Minute Targets in High-Resolution Aerial Imagery across Temporal Shifts** (December 2025)  
+  **Mohammad Sadegh Gholizadeh**, Amir Arsalan Rezapour, Hamidreza Shayegh, Ehsan Pazouki  
+  [[arXiv](https://arxiv.org/abs/2512.11360)] [[alphaXiv](https://www.alphaxiv.org/abs/2512.11360)]
+
+* **Robust Multi-Disease Retinal Classification via Xception-Based Transfer Learning and W-Net Vessel Segmentation** (December 2025)  
+  **Mohammad Sadegh Gholizadeh**, Amir Arsalan Rezapour  
+  [[arXiv](https://arxiv.org/abs/2512.10608)] [[alphaXiv](https://www.alphaxiv.org/abs/2512.10608)]
 
 Teaching & Mentoring
 ======
