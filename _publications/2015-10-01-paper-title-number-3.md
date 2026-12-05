@@ -1,6 +1,7 @@
 ---
 title: "Implicit Chain of Thought in Large Language Models"
 collection: publications
+published: false
 permalink: /publication/2024-implicit-chain-of-thought
 excerpt: 'Training language models to reason internally using hidden states rather than explicit verbalization, with focus on mathematical operations.'
 date: 2024-11-01
